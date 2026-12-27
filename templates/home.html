@@ -1,233 +1,186 @@
 {% load static %}
-
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Artem</title>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10110e">
+    <meta name="description" content="Брейкинг для новичков и продолжающих. Найди свой стиль, команду и запишись на пробную тренировку.">
+    <title>BREAK / POINT — школа брейкинга</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{% static 'style.css' %}">
 </head>
-
 <body>
+    <a class="skip-link" href="#main">Перейти к содержимому</a>
 
-<header class="header">
+    <header class="site-header">
+        <a class="brand" href="#top" aria-label="BREAK POINT — на главную">
+            <span class="brand-mark">B<span>/</span>P</span>
+            <span class="brand-name">BREAK<br>POINT</span>
+        </a>
+        <nav class="main-nav" aria-label="Основная навигация">
+            <a href="#about">О школе</a>
+            <a href="#classes">Направления</a>
+            <a href="#schedule">Расписание</a>
+            <a href="#team">Тренеры</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+        <a class="header-cta" href="{{ whatsapp_url }}" target="_blank" rel="noopener noreferrer">
+            Записаться <span aria-hidden="true">↗</span>
+        </a>
+    </header>
 
-    <div class="logo">
-        ARTEM
-    </div>
+    <main id="main">
+        <section class="hero" id="top">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="status-dot"></span> ШКОЛА БРЕЙКИНГА · НАБОР ОТКРЫТ</p>
+                <h1>ТВОЙ ТАНЕЦ.<br><span>ТВОИ ПРАВИЛА.</span></h1>
+                <p class="hero-description">Брейкинг — это движение, музыка и характер. Начни с нуля, прокачай базу и найди свой стиль в команде.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="{{ whatsapp_url }}" target="_blank" rel="noopener noreferrer">
+                        Записаться на пробное <span aria-hidden="true">↗</span>
+                    </a>
+                    <a class="text-link" href="#schedule">Смотреть расписание <span aria-hidden="true">↓</span></a>
+                </div>
+                <div class="hero-note"><span class="note-line"></span> НОВИЧКАМ МОЖНО БЕЗ ПОДГОТОВКИ</div>
+            </div>
+            <div class="hero-art" role="img" aria-label="Графический постер о брейкинге">
+                <div class="art-grid"></div>
+                <div class="art-orbit art-orbit-one"></div>
+                <div class="art-orbit art-orbit-two"></div>
+                <span class="art-side-label">FIND YOUR<br>OWN RHYTHM</span>
+                <span class="art-top-label">EST. ON THE FLOOR</span>
+                <span class="art-number">01</span>
+                <div class="art-core">
+                    <span class="art-star" aria-hidden="true">✳</span>
+                    <span class="art-word">BREAK<br><span>THE</span><br>RULES</span>
+                    <span class="art-caption">MOVE WITH PURPOSE — 2026</span>
+                </div>
+                <span class="art-bottom-label">POWER · STYLE · SOUL</span>
+            </div>
+            <a class="scroll-cue" href="#about"><span>ЛИСТАЙ ВНИЗ</span><span aria-hidden="true">↓</span></a>
+        </section>
 
-    <nav>
-        <a href="#about">About</a>
-        <a href="#interests">Interests</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-    </nav>
-
-</header>
-
-
-<main>
-
-    <section class="hero">
-
-        <div class="hero-text">
-
-            <p class="small-title">
-                HELLO, I'M
-            </p>
-
-            <h1>
-                Artem
-            </h1>
-
-            <h2>
-                Student · Developer · Creator
-            </h2>
-
-            <p class="description">
-                I like programming, technology,
-                games and creating my own projects.
-            </p>
-
-            <a href="#about" class="button">
-                About me
-            </a>
-
+        <div class="ticker" aria-hidden="true">
+            <div class="ticker-track">
+                <span>ПОЙМАЙ РИТМ</span><b>✳</b><span>ПРОКАЧАЙ БАЗУ</span><b>✳</b><span>ТАНЦУЙ СВОЁ</span><b>✳</b>
+                <span>ПОЙМАЙ РИТМ</span><b>✳</b><span>ПРОКАЧАЙ БАЗУ</span><b>✳</b><span>ТАНЦУЙ СВОЁ</span><b>✳</b>
+            </div>
         </div>
 
-
-        
-
-</section>
-
-
-    <section class="section" id="about">
-
-        <p class="section-number">
-            01
-        </p>
-
-        <h2>
-            About me
-        </h2>
-
-        <p class="big-text">
-            My name is Artem. I'm a student and I'm learning
-            programming and web development.
-            I like technology, games and creating new things.
-        </p>
-
-    </section>
-
-
-    <section class="section" id="interests">
-
-        <p class="section-number">
-            02
-        </p>
-
-        <h2>
-            Interests
-        </h2>
-
-        <div class="cards">
-
-            <div class="card">
-                <span>01</span>
-                <h3>Programming</h3>
-                <p>Python, Django and application development.</p>
+        <section class="section about-section" id="about">
+            <div class="section-heading">
+                <p class="eyebrow"><span class="section-index">01</span> ЗНАКОМСТВО</p>
+                <h2>Больше, чем<br><span>танец.</span></h2>
             </div>
-
-            <div class="card">
-                <span>02</span>
-                <h3>Technology</h3>
-                <p>Computers, AI and new technology.</p>
+            <div class="about-copy">
+                <p class="about-lead">Здесь не нужно быть идеальным. Нужно просто начать двигаться.</p>
+                <p>На тренировках разбираем базовые движения, учимся слышать музыку и постепенно собираем собственный стиль. Тренер подскажет, как начать безопасно и двигаться в комфортном темпе.</p>
+                <a class="text-link dark-link" href="#classes">Что будем изучать <span aria-hidden="true">↘</span></a>
+                <div class="stat-row">
+                    <div><strong>0</strong><span>опыт нужен<br>для старта</span></div>
+                    <div><strong>100<span>%</span></strong><span>движение<br>в своём темпе</span></div>
+                    <div><strong>1</strong><span>шаг — и ты<br>на тренировке</span></div>
+                </div>
             </div>
+        </section>
 
-            <div class="card">
-                <span>03</span>
-                <h3>Gaming</h3>
-                <p>PC games, consoles and game development.</p>
+        <section class="section classes-section" id="classes">
+            <div class="section-heading section-heading-row">
+                <div>
+                    <p class="eyebrow"><span class="section-index">02</span> НАПРАВЛЕНИЯ</p>
+                    <h2>Выбери свой<br><span>уровень.</span></h2>
+                </div>
+                <p class="heading-aside">От первых шагов до собственного фриза — растём без спешки и сравнения с другими.</p>
             </div>
-
-        </div>
-
-    </section>
-
-
-    <section class="section" id="projects">
-
-        <p class="section-number">
-            03
-        </p>
-
-        <h2>
-            Projects
-        </h2>
-
-        <div class="project">
-
-            <div>
-                <p class="project-type">
-                    DEVELOPMENT
-                </p>
-
-                <h3>
-                    JARVIS Messenger
-                </h3>
-
-                <p>
-                    My messenger project created while
-                    learning application development.
-                </p>
+            <div class="class-list">
+                <article class="class-card">
+                    <span class="class-number">01 / START</span>
+                    <div><h3>С нуля</h3><p>Базовые шаги, чувство ритма и первые связки. Подходит, даже если раньше ты не танцевал.</p></div>
+                    <span class="class-arrow" aria-hidden="true">↗</span>
+                </article>
+                <article class="class-card">
+                    <span class="class-number">02 / FOUNDATION</span>
+                    <div><h3>База</h3><p>Топрок, футворк, переходы и контроль тела — собираем уверенный фундамент.</p></div>
+                    <span class="class-arrow" aria-hidden="true">↗</span>
+                </article>
+                <article class="class-card">
+                    <span class="class-number">03 / YOUR STYLE</span>
+                    <div><h3>Свободный стиль</h3><p>Музыкальность, импровизация и личная подача. Учимся танцевать по-своему.</p></div>
+                    <span class="class-arrow" aria-hidden="true">↗</span>
+                </article>
             </div>
+            <p class="section-footnote">Не знаешь, с чего начать? Напиши нам — поможем подобрать группу.</p>
+        </section>
 
-            <span>
-                ↗
-            </span>
+        <section class="schedule-section" id="schedule">
+            <div class="schedule-inner">
+                <div class="section-heading">
+                    <p class="eyebrow"><span class="section-index">03</span> РАСПИСАНИЕ</p>
+                    <h2>Встречаемся<br><span>на танцполе.</span></h2>
+                    <p class="schedule-intro">Группы для старта и продолжающих. Напиши нам — подскажем актуальные дни, время и свободные места.</p>
+                    <a class="button button-primary" href="{{ whatsapp_url }}" target="_blank" rel="noopener noreferrer">Узнать расписание <span aria-hidden="true">↗</span></a>
+                </div>
+                <div class="schedule-board">
+                    <div class="schedule-board-head"><span>ГРУППА</span><span>ДЛЯ КОГО</span><span>ВРЕМЯ</span></div>
+                    <div class="schedule-row"><span><i class="schedule-dot"></i>START</span><span>Новички</span><span>Спросить ↗</span></div>
+                    <div class="schedule-row"><span><i class="schedule-dot"></i>FOUNDATION</span><span>Продолжающие</span><span>Спросить ↗</span></div>
+                    <div class="schedule-row"><span><i class="schedule-dot"></i>OPEN FLOOR</span><span>Все уровни</span><span>Спросить ↗</span></div>
+                    <p class="schedule-hint">Актуальные дни, время и возраст групп уточняйте при записи.</p>
+                </div>
+            </div>
+        </section>
 
-        </div>
+        <section class="section team-section" id="team">
+            <div class="section-heading section-heading-row">
+                <div>
+                    <p class="eyebrow"><span class="section-index">04</span> КОМАНДА</p>
+                    <h2>Тренеры,<br><span>которые в теме.</span></h2>
+                </div>
+                <p class="heading-aside">Практикующие танцоры помогут освоить технику, поверить в себя и получать удовольствие от движения.</p>
+            </div>
+            <div class="team-grid">
+                <article class="team-card team-card-lime">
+                    <span class="team-card-index">01 — ОСНОВА</span><span class="team-symbol" aria-hidden="true">↘</span>
+                    <div><p>НАЧИНАЮЩИЕ</p><h3>Поставим<br>уверенную базу.</h3></div>
+                </article>
+                <article class="team-card team-card-dark">
+                    <span class="team-card-index">02 — ТЕХНИКА</span><span class="team-symbol" aria-hidden="true">✳</span>
+                    <div><p>ПРОДОЛЖАЮЩИЕ</p><h3>Отточим<br>твой стиль.</h3></div>
+                </article>
+                <article class="team-card team-card-outline">
+                    <span class="team-card-index">03 — ПОДДЕРЖКА</span><span class="team-symbol" aria-hidden="true">↗</span>
+                    <div><p>КОМЬЮНИТИ</p><h3>Растём<br>вместе.</h3></div>
+                </article>
+            </div>
+            <p class="section-footnote">Состав тренеров и группы подбираются под актуальное расписание.</p>
+        </section>
 
-    </section>
+        <section class="location-section" id="contacts">
+            <div class="location-inner">
+                <div>
+                    <p class="eyebrow"><span class="section-index">05</span> КАК НАС НАЙТИ</p>
+                    <h2>Увидимся<br><span>в зале.</span></h2>
+                </div>
+                <div class="location-info">
+                    <div class="location-item"><span class="location-label">АДРЕС</span><p>Напиши нам — отправим адрес ближайшего зала и подскажем, как добраться.</p></div>
+                    <div class="location-item"><span class="location-label">ПЕРВОЕ ЗАНЯТИЕ</span><p>Расскажем, что взять с собой и в какую группу лучше прийти.</p></div>
+                    <a class="button button-primary location-button" href="{{ whatsapp_url }}" target="_blank" rel="noopener noreferrer">Спросить в WhatsApp <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+        </section>
+    </main>
 
-    <section class="section" id="gallery">
-
-    <p class="section-number">
-        04
-    </p>
-
-    <h2>
-        Gallery
-    </h2>
-
-    <div class="gallery">
-
-        <img src="{% static 'img/photo1.jpg' %}" alt="Photo 1">
-        <img src="{% static 'img/photo2.jpg' %}" alt="Photo 2">
-        <img src="{% static 'img/photo3.jpg' %}" alt="Photo 3">
-        <img src="{% static 'img/photo4.jpg' %}" alt="Photo 4">
-
-    </div>
-
-</section>
-
-</section>
-
-    <section class="section" id="contact">
-
-        <p class="section-number">
-            05
-        </p>
-
-        <h2>
-            Contact
-        </h2>
-
-      <div class="contacts">
-
-    <a
-        href="https://t.me/counterstrike993"
-        target="_blank"
-        rel="noopener noreferrer"
-    >
-        Telegram
-    </a>
-
-    <a
-    href="https://www.instagram.com/nftgeerd/"
-    target="_blank"
-    rel="noopener noreferrer"
->
-    Instagram
-    </a>
-
-    <a
-        href="https://github.com/uncomik"
-        target="_blank"
-        rel="noopener noreferrer"
-    >
-        GitHub
-    </a>
-
-    <a href="mailto:a79256784252@gmail.com">
-        Email
-    </a>
-
-</div>
-
-    </section>
-
-</main>
-
-
-<footer>
-    © 2026 Artem
-</footer>
-
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="#top">
+            <span class="brand-mark">B<span>/</span>P</span>
+            <span class="brand-name">BREAK<br>POINT</span>
+        </a>
+        <p>Поймай ритм. Найди своё.</p>
+        <a class="footer-up" href="#top">НАВЕРХ ↑</a>
+        <span class="copyright">© 2026 · BREAK / POINT</span>
+    </footer>
 </body>
-
 </html>
